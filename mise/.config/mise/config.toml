@@ -1,0 +1,13 @@
+[tools]
+atuin = "latest"
+claude = "latest"
+codex = "latest"
+eza = "latest"
+fd = "latest"
+fzf = "latest"
+gh = "latest"
+go = "latest"
+lazygit = "latest"
+ripgrep = "latest"
+rust = "latest"
+tree-sitter = "latest"
